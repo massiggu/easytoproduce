@@ -50,7 +50,7 @@ customElements.define('lotto-ball', LottoBall);
 
 
 const generateBtn = document.getElementById('generate-btn');
-const lottoNumbersContainer = document.getElementById('lotto-numbers');
+const lottoNumbersContainer = document.getElementById('numbers-container');
 
 const generateUniqueNumbers = (count, min, max) => {
     const numbers = new Set();
