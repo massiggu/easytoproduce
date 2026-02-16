@@ -6,7 +6,7 @@
   # Use https://search.nixos.org/packages to find packages
   packages = [
     pkgs.nodejs_20
-    pkgs.python3
+    pkgs.nodePackages.http-server
   ];
   # Sets environment variables in the workspace
   env = {};
@@ -21,7 +21,7 @@
       enable = true;
       previews = {
         web = {
-          command = ["python3" "-m" "http.server" "$PORT" "--bind" "0.0.0.0"];
+          command = ["http-server" "-p" "$PORT" "-a" "0.0.0.0"];
           manager = "web";
         };
       };
